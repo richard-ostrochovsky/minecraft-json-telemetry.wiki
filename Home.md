@@ -7,5 +7,5 @@ Welcome to the minecraft-json-telemetry wiki!
 1. `cd minecraft-json-telemetry/` (once for repeated steps below)
 1. Do changes in cloned repository.
 1. `git add ...` (if any files or directories added)
-1. `git commit -m "resolves #N" ; git push` This will create a link to the issue in your commit message on GitHub. You can also use keywords like fix, fixes, close, closes, resolve, or resolves to automatically close the issue when the commit is merged into the default branch.
+1. `git commit -m "resolves #N" ; git push` This will create a link to the issue in your commit message on GitHub (replace N with correct issue number). You can also use keywords like fix, fixes, close, closes, resolve, or resolves to automatically close the issue when the commit is merged into the default branch.
 
