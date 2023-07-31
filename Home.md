@@ -1,6 +1,6 @@
 Welcome to the minecraft-json-telemetry wiki!
 
-# How to collaborate
+# How to collaborate (from Linux command-line)
 
 1. Fork repository [https://github.com/dmytroshytyi-6WIND/minecraft-json-telemetry](https://github.com/dmytroshytyi-6WIND/minecraft-json-telemetry) (once for repeated steps below).
 1. `git clone https://github.com/<github-account>/minecraft-json-telemetry.git` (once for repeated steps below)
